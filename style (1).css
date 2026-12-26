@@ -1,0 +1,310 @@
+/* Fixed minor stray hex code (#575C8C) on line 248 so tablet media query works properly */
+:root {
+    --black: #111111;
+    --champagne: #D8C3A5;
+    --card: #1C1C1C;
+    --white: #FFFFFF;
+    --gray: #B8B8B8;
+    --border: #514638;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.navbar {
+    background: rgba(9, 9, 9, 0.97);
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+    color: var(--champagne) !important;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: var(--white) !important;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover { color: var(--champagne) !important; }
+
+.hero {
+    background: var(--black);
+    padding: 80px 0 30px;
+}
+
+.welcome, .small-heading {
+    color: var(--champagne);
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.hero h1 span { color: var(--champagne); }
+.hero h3 { font-size: 23px; color: var(--gray); }
+
+.hero-text {
+    max-width: 550px;
+    color: var(--gray);
+    line-height: 1.9;
+    margin: 25px 0;
+}
+
+.btn-champagne {
+    background: var(--champagne);
+    color: var(--black);
+    border: 1px solid var(--champagne);
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-champagne:hover {
+    background: transparent;
+    color: var(--champagne);
+}
+
+.btn-outline-champagne {
+    color: var(--champagne);
+    border: 1px solid var(--champagne);
+    border-radius: 30px;
+    padding: 12px 25px;
+}
+
+.btn-outline-champagne:hover {
+    background: var(--champagne);
+    color: var(--black);
+}
+
+.profile-circle {
+    width: 280px;
+    height: 280px;
+    margin: auto;
+    border-radius: 50%;
+    border: 5px solid var(--champagne);
+    background: var(--card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(216, 195, 165, 0.15);
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-circle i { font-size: 150px; color: var(--champagne); }
+.profile-caption { color: var(--champagne); margin-top: 25px; }
+
+.section {
+    padding: 100px 0;
+    background: var(--black);
+}
+
+.alternate-section { background: #181818; }
+
+.section-title {
+    color: var(--champagne);
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 55px;
+}
+
+.description { color: var(--gray); line-height: 1.9; }
+
+.info-card {
+    background: var(--card);
+    border-left: 4px solid var(--champagne);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.info-card p {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--gray);
+}
+
+.info-card p:last-child { border-bottom: none; }
+.info-card strong { color: var(--champagne); }
+
+.custom-card {
+    height: 100%;
+    padding: 35px 25px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--champagne);
+    box-shadow: 0 10px 25px rgba(216, 195, 165, 0.08);
+}
+
+.custom-card i {
+    font-size: 45px;
+    color: var(--champagne);
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.custom-card h4 { color: var(--champagne); margin-bottom: 15px; }
+.custom-card p { color: var(--gray); line-height: 1.8; }
+
+.education-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-bottom: 4px solid var(--champagne);
+    border-radius: 15px;
+}
+
+.education-card i { font-size: 55px; color: var(--champagne); }
+.education-card h3 { margin: 20px 0; }
+.education-card p { color: var(--gray); line-height: 1.8; }
+.education-card span { color: var(--champagne); }
+
+.social-links { margin-top: 30px; }
+
+.social-links a {
+    width: 52px;
+    height: 52px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8px;
+    color: var(--champagne);
+    border: 1px solid var(--champagne);
+    border-radius: 50%;
+    font-size: 23px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--champagne);
+    color: var(--black);
+    transform: translateY(-5px);
+}
+
+footer {
+    background: #090909;
+    padding: 25px 0;
+    border-top: 1px solid var(--border);
+}
+
+footer p { color: var(--gray); margin: 5px 0; }
+
+/* Phones: 320px–575px */
+@media (max-width: 575px) {
+    .hero {
+        text-align: center;
+        padding-top: 110px;
+        padding-bottom: 50px;
+    }
+
+    .hero h1 { font-size: 29px; }
+    .hero h3 { font-size: 17px; }
+    .welcome { font-size: 11px; letter-spacing: 2px; }
+
+    .hero-text {
+        font-size: 14px;
+        margin: 20px auto;
+    }
+
+    .profile-circle { width: 190px; height: 190px; }
+    .profile-circle i { font-size: 100px; }
+    .profile-caption { font-size: 17px; }
+
+    .section { padding: 60px 15px; }
+    .section-title { font-size: 27px; margin-bottom: 35px; }
+
+    .education-card { padding: 22px; }
+    .custom-card { padding: 25px 18px; }
+
+    .social-links a {
+        width: 43px;
+        height: 43px;
+        font-size: 19px;
+        margin: 5px;
+    }
+
+    .btn-champagne, .btn-outline-champagne {
+        display: inline-block;
+        margin: 5px 2px;
+        padding: 10px 17px;
+        font-size: 13px;
+    }
+}
+
+/* Tablets: 576px–991px */
+@media (min-width: 576px) and (max-width: 991px) {
+    .hero {
+        text-align: center;
+        padding-top: 110px;
+    }
+
+    .hero h1 { font-size: 40px; }
+    .hero-text { margin: 20px auto; }
+    .profile-circle { width: 230px; height: 230px; }
+    .profile-circle i { font-size: 120px; }
+    .section { padding: 75px 20px; }
+    .section-title { font-size: 32px; }
+}
+
+/* Laptops and small PCs: 992px–1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hero h1 { font-size: 45px; }
+    .profile-circle { width: 250px; height: 250px; }
+    .section { padding: 85px 0; }
+    .nav-link { margin-left: 5px; font-size: 14px; }
+}
+
+/* Large desktop PCs: 1200px and above */
+@media (min-width: 1200px) {
+    .container { max-width: 1140px; }
+    .hero h1 { font-size: 55px; }
+    .section { padding: 100px 0; }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+    .hero h1 { font-size: 25px; }
+    .hero h3 { font-size: 15px; }
+    .profile-circle { width: 160px; height: 160px; }
+    .profile-circle i { font-size: 85px; }
+    .section-title { font-size: 24px; }
+}

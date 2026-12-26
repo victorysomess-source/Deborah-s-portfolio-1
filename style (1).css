@@ -1,4 +1,4 @@
-/* Fixed minor stray hex code (#575C8C) on line 248 so tablet media query works properly */
+
 :root {
     --black: #111111;
     --champagne: #D8C3A5;
@@ -270,7 +270,7 @@ footer p { color: var(--gray); margin: 5px 0; }
     }
 }
 
-/* Tablets: 576px–991px */
+
 @media (min-width: 576px) and (max-width: 991px) {
     .hero {
         text-align: center;
@@ -285,7 +285,7 @@ footer p { color: var(--gray); margin: 5px 0; }
     .section-title { font-size: 32px; }
 }
 
-/* Laptops and small PCs: 992px–1199px */
+
 @media (min-width: 992px) and (max-width: 1199px) {
     .hero h1 { font-size: 45px; }
     .profile-circle { width: 250px; height: 250px; }
@@ -293,14 +293,14 @@ footer p { color: var(--gray); margin: 5px 0; }
     .nav-link { margin-left: 5px; font-size: 14px; }
 }
 
-/* Large desktop PCs: 1200px and above */
+
 @media (min-width: 1200px) {
     .container { max-width: 1140px; }
     .hero h1 { font-size: 55px; }
     .section { padding: 100px 0; }
 }
 
-/* Very small phones */
+
 @media (max-width: 360px) {
     .hero h1 { font-size: 25px; }
     .hero h3 { font-size: 15px; }
